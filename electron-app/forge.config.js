@@ -1,7 +1,9 @@
-const { FusesPlugin } = require('@electron-forge/plugin-fuses');
-const { FuseV1Options, FuseVersion } = require('@electron/fuses');
+import { FusesPlugin } from '@electron-forge/plugin-fuses';
+import { FuseV1Options, FuseVersion } from '@electron/fuses';
+import { join } from 'node:path';
+import { cp } from 'node:fs/promises';
 
-module.exports = {
+const config = {
   packagerConfig: {
     asar: true,
     // All of our main process dependencies are bundled into the vite build
@@ -50,6 +52,19 @@ module.exports = {
     },
   },
   rebuildConfig: {},
+  hooks: {
+    async packageAfterCopy(_config, buildPath) {
+      if (!process.env.PACKAGE_WEBAPP_PATH) {
+        throw new Error('PACKAGE_WEBAPP_PATH must be set in order to package');
+      }
+
+      // When packaging, copy the Ember app from the specified location into
+      // the expected location inside the package.
+      await cp(process.env.PACKAGE_WEBAPP_PATH, join(buildPath, 'ember-dist'), {
+        recursive: true,
+      });
+    },
+  },
   makers: [
     {
       name: '@electron-forge/maker-squirrel',
@@ -112,3 +127,5 @@ module.exports = {
     }),
   ],
 };
+
+export default config;
