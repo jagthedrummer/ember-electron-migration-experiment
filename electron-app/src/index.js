@@ -49,12 +49,12 @@ app.on('ready', async () => {
   await handleFileUrls(emberAppDir);
 
   mainWindow = new BrowserWindow({
-    width: 800,
-    height: 600,
+    width: 1600,
+    height: 1200,
   });
 
   // If you want to open up dev tools programmatically, call
-  // mainWindow.openDevTools();
+  mainWindow.openDevTools();
 
   // Load the ember application
   mainWindow.loadURL(emberAppURL);
