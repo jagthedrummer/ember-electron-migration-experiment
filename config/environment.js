@@ -4,8 +4,16 @@ module.exports = function (environment) {
   const ENV = {
     modulePrefix: 'ember-electron-migration-experiment',
     environment,
-    rootURL: process.env.EMBER_CLI_ELECTRON ? '' : '/',
-    locationType: process.env.EMBER_CLI_ELECTRON ? 'hash' : 'history',
+    rootURL: '/',
+    // The `app://renderer` protocol handler in the Electron main process
+    // handles two kinds of URLs, page-load URLs (i.e. URLs that correspond to
+    // routes in `router.ts`), and asset URLs, e.g. images, fonts, etc. The
+    // page-load URLs must return our `index.html`, so to make it easy for the
+    // main process to distinguish, we make all of our routes start with
+    // `/webapp` (see `app/router.ts`, which uses this as the router's
+    // `rootURL`).
+    routerRootURL: '/webapp/',
+    locationType: 'history',
     EmberENV: {
       EXTEND_PROTOTYPES: false,
       FEATURES: {
