@@ -1,7 +1,7 @@
 import pageTitle from 'ember-page-title/helpers/page-title';
 import WelcomePage from 'ember-welcome-page/components/welcome-page';
 
-console.log('require = ', require)
+//console.log('require = ', require)
 console.log('window.require = ', window.require)
 console.log('window.requireNode = ', window.requireNode)
 
