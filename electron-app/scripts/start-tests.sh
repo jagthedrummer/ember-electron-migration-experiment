@@ -12,8 +12,4 @@
 #
 
 PORT=${1:-4200}
-# TODO: For some reason this line isn't working:
-# yarn electron-forge start --app-path .vite/build/test-ember.js -- "http://localhost:${PORT}/tests"
-# But the line below does work. Theoretically test-ember.js should be setting the ELECTRON_WEBAPP_LOCATION
-# env var, but that doesn't seem to be happening. Something isn't wired up quite right?
-ELECTRON_WEBAPP_LOCATION="http://localhost:${PORT}/tests" yarn electron-forge start --app-path .vite/build/test-ember.js -- "http://localhost:${PORT}/tests"
+npx electron-forge start --app-path .vite/build/test-ember.js -- "http://localhost:${PORT}/tests"

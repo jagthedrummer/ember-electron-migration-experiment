@@ -32,4 +32,4 @@ case "$ARG" in
     ;;
 esac
 
-ELECTRON_WEBAPP_LOCATION="$LOCATION" npm start
+ELECTRON_WEBAPP_LOCATION="$LOCATION" npx electron-forge start

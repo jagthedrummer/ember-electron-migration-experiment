@@ -23,8 +23,7 @@
     "lint:js": "eslint . --cache",
     "lint:js:fix": "eslint . --fix",
     "start": "vite",
-    "test": "concurrently \"npm:lint\" \"npm:test:*\" --names \"lint,test:\" --prefixColors auto",
-    "test:ember": "vite build --mode development && ember test --path dist"
+    "test": "vite build --mode development --outDir dist-tests && testem --file testem.js ci --port 0"
   },
   "devDependencies": {
     "@babel/core": "^7.28.4",
