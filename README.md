@@ -12,6 +12,7 @@ A demo app showing a migration path from `ember-electron` to `electron-forge` an
 3. [Switched the electron app to build with vite.](https://github.com/jagthedrummer/ember-electron-migration-experiment/pull/3)
 4. [Remove `ember-electron`](https://github.com/jagthedrummer/ember-electron-migration-experiment/pull/4)
 5. [Use the `ember-vite-codemod` to start building the ember app with vite.](https://github.com/jagthedrummer/ember-electron-migration-experiment/pull/5)
+6. [Add a hook to get packaging to work correctly.](https://github.com/jagthedrummer/ember-electron-migration-experiment/pull/6)
 
 After completing step 3 the `require` functionality introduced in step 2 will be broken. After completing step 5 it works again. 🎉
 
