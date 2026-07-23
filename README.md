@@ -1,7 +1,19 @@
 # ember-electron-migration-experiment
 
-This README outlines the details of collaborating on this Ember application.
-A short introduction of this app could easily go here.
+A demo app showing a migration path from `ember-electron` to `electron-forge` and
+`vite`.
+
+[The five PRs on this project show the evolution.](https://github.com/jagthedrummer/ember-electron-migration-experiment/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
+
+0. I generated a new Ember 6.8 app with the classic build by doing this:
+    `npx ember-cli@6.8 new ember-electron-migration-experiment -b @ember-tooling/classic-build-app-blueprint@6.8`
+1. [Installed and configured `ember-electron`.](https://github.com/jagthedrummer/ember-electron-migration-experiment/pull/1)
+2. [Added some functionality to the ember app to use `require` to access node modules and configure `nodeIntegration` for electron.](https://github.com/jagthedrummer/ember-electron-migration-experiment/pull/2)
+3. [Switched the electron app to build with vite.](https://github.com/jagthedrummer/ember-electron-migration-experiment/pull/3)
+4. [Remove `ember-electron`](https://github.com/jagthedrummer/ember-electron-migration-experiment/pull/4)
+5. [Use the `ember-vite-codemod` to start building the ember app with vite.](https://github.com/jagthedrummer/ember-electron-migration-experiment/pull/5)
+
+After completing step 3 the `require` functionality introduced in step 2 will be broken. After completing step 5 it works again. 🎉
 
 ## Prerequisites
 
