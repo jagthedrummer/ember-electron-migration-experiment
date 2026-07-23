@@ -1,0 +1,3 @@
+nodejs 24.18.0
+# pythos is neede by node-gyp
+python 3.10.9
