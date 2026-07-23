@@ -3,7 +3,7 @@
   "productName": "ember-electron-migration-experiment",
   "version": "0.0.0",
   "description": "Small description for ember-electron-migration-experiment goes here",
-  "main": "src/index.js",
+  "main": ".vite/build/main.js",
   "private": true,
   "scripts": {
     "start": "electron-forge start",
