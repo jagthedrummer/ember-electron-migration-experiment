@@ -5,6 +5,10 @@ import handleAppUrls, {
 } from './handle-app-urls';
 import { getWebappServeDirectory } from './webapp';
 
+
+app.commandLine.appendSwitch('remote-debugging-port', '9222');
+app.commandLine.appendSwitch('remote-debugging-address', '127.0.0.1');
+
 // In test mode, we have the webapp location passed as a command-line argument
 // since that makes testem integration much easier, and unlike in dev mode, we
 // don't need to handle any other command-line arguments.

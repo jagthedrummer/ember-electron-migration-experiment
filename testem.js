@@ -3,6 +3,7 @@
 module.exports = {
   test_page: 'tests/index.html?hidepassed',
   disable_watching: true,
+  cwd: 'dist-tests',
   browser_start_timeout: 120,
   // When we run under testem, we build into dist-tests (see the test script in
   // package.json), so set testem's cwd to dist-tests so its dev server will
@@ -44,6 +45,11 @@ module.exports = {
   },
   launch_in_ci: ['Electron'],
   launch_in_dev: ['Electron'],
+  middleware: [
+    require("testem-code-coverage").middleware({
+      /* optional config here */
+    }),
+  ],
 };
 
 // As mentioned above, `electron-forge` doesn't do proper signal handling, so we
