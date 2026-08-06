@@ -89,6 +89,6 @@
     "./*": "./app/*"
   },
   "dependencies": {
-    "testem-code-coverage": "file:.yalc/testem-code-coverage"
+    "testem-code-coverage": "^0.2.0"
   }
 }

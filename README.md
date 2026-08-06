@@ -1,7 +1,15 @@
 # ember-electron-migration-experiment
 
-This README outlines the details of collaborating on this Ember application.
-A short introduction of this app could easily go here.
+## testem-code-coverage branch
+
+This is an attempt to get `testem-code-coverage` to work with electron.
+
+If you do this:
+
+```
+npm install
+npm run test
+```
 
 ## Prerequisites
 
