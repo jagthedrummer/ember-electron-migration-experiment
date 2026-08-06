@@ -38,10 +38,16 @@ module.exports = {
         // our test entrypoint (`test-ember.ts`) can use it to load the test
         // webapp via the testem server.
         '--',
+        '--remote-debugging-port=9222',
       ],
       protocol: 'browser',
     },
   },
+  middleware: [
+    require("testem-code-coverage").middleware({
+      /* optional config here */
+    }),
+  ],
   launch_in_ci: ['Electron'],
   launch_in_dev: ['Electron'],
 };
