@@ -24,6 +24,7 @@ module('Integration | Component | foo', function (hooks) {
     </template>);
 
     assert.dom().hasText('template block text');
+    assert.dom().hasText('some other text');
     //await pauseTest();
   });
 });
