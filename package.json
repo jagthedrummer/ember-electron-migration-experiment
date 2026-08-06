@@ -84,5 +84,8 @@
   "exports": {
     "./tests/*": "./tests/*",
     "./*": "./app/*"
+  },
+  "dependencies": {
+    "testem-code-coverage": "^0.2.0"
   }
 }
