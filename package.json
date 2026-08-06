@@ -23,7 +23,8 @@
     "lint:js": "eslint . --cache",
     "lint:js:fix": "eslint . --fix",
     "start": "vite",
-    "test": "vite build --mode development --outDir dist-tests && testem --file testem.js ci --port 0"
+    "test": "vite build --mode development --outDir dist-tests && testem --file testem.js ci --port 0",
+    "test:chrome": "vite build --mode development --outDir dist-tests && testem --file testem.chrome.cjs ci --port 0"
   },
   "devDependencies": {
     "@babel/core": "^7.28.4",
