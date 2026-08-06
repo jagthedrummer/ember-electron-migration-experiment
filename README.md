@@ -44,10 +44,10 @@ In `coverage/errors.log` you should see something like this:
 ```
 
 If you comment out the lines in `testem.js` that activate the `testem-code-coverage` middleware then
-running `npm test` should pop open an electron window, run the tests, then exit.
+running `npm run test` should pop open an electron window, run the tests, then exit.
 
 ```
-npm test
+npm run test
 
 # snip
 
@@ -63,6 +63,12 @@ ok 4 Chrome 150.0 - [0 ms] - ember-qunit: Ember.onerror validation: Ember.onerro
 # fail  0
 
 # ok
+```
+
+When the middleware is enabled you can run tests via chorome that will wor and generate coverage:
+
+```
+npm run test:chrome
 ```
 
 
