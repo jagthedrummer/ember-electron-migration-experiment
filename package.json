@@ -25,7 +25,8 @@
     "start": "vite",
     "test": "vite build --mode development --outDir dist-tests && testem --file testem.js ci --port 0",
     "test:build": "vite build --mode development --outDir dist-tests",
-    "test:run": "testem --file testem.js ci --port 0"
+    "test:run": "testem --file testem.js ci --port 0",
+    "test:run:chrome": "testem --file testem.chrome.cjs ci --port 0"
   },
   "devDependencies": {
     "@babel/core": "^7.28.4",

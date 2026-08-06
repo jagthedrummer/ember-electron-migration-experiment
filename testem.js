@@ -45,11 +45,11 @@ module.exports = {
   },
   launch_in_ci: ['Electron'],
   launch_in_dev: ['Electron'],
-  middleware: [
-    require("testem-code-coverage").middleware({
-      /* optional config here */
-    }),
-  ],
+  //middleware: [
+    //require("testem-code-coverage").middleware({
+      //[> optional config here <]
+    //}),
+  //],
 };
 
 // As mentioned above, `electron-forge` doesn't do proper signal handling, so we
