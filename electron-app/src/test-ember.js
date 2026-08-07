@@ -8,7 +8,7 @@ import { getWebappServeDirectory } from './webapp';
 // In test mode, we have the webapp location passed as a command-line argument
 // since that makes testem integration much easier, and unlike in dev mode, we
 // don't need to handle any other command-line arguments.
-const webappLocation = new URL(process.argv[2]);
+const webappLocation = new URL(process.argv[3]);
 
 // Parse out the origin. Note that this won't work for `app:` URLs, but we
 // never expect to use `app:` URLs when testing -- we either load from a
