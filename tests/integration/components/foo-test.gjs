@@ -1,6 +1,6 @@
 import { module, test } from 'qunit';
 import { setupRenderingTest } from 'ember-electron-migration-experiment/tests/helpers';
-import { render } from '@ember/test-helpers';
+import { render, click, pauseTest } from '@ember/test-helpers';
 import Foo from 'ember-electron-migration-experiment/components/foo';
 
 module('Integration | Component | foo', function (hooks) {
@@ -14,15 +14,9 @@ module('Integration | Component | foo', function (hooks) {
 
     await render(<template><Foo /></template>);
 
-    assert.dom().hasText('');
-
-    // Template block usage:
-    await render(<template>
-      <Foo>
-        template block text
-      </Foo>
-    </template>);
-
-    assert.dom().hasText('template block text');
+    assert.dom().includesText('The count = 0');
+    await click('[data-test-inc]')
+    assert.dom().includesText('The count = 1');
+    //await pauseTest()
   });
 });

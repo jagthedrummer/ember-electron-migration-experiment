@@ -1,5 +1,6 @@
 import pageTitle from 'ember-page-title/helpers/page-title';
 import WelcomePage from 'ember-welcome-page/components/welcome-page';
+import Foo from '../components/foo';
 
 //console.log('require = ', require)
 console.log('window.require = ', window.require)
@@ -30,6 +31,8 @@ try{
   {{pageTitle "EmberElectronMigrationExperiment"}}
 
   {{outlet}}
+
+  <Foo/>
 
   {{! The following component displays Ember's default welcome message. }}
   <WelcomePage />
