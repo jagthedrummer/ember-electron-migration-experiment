@@ -87,6 +87,6 @@
     "./*": "./app/*"
   },
   "dependencies": {
-    "testem-code-coverage": "^0.2.0"
+    "testem-code-coverage": "^0.2.2"
   }
 }
